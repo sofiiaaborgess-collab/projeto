@@ -57,4 +57,11 @@
     <a-entity camera></a-entity>
 
   </a-scene>
+  <script>
+  const scene = document.querySelector("a-scene");
+
+  scene.addEventListener("loaded", function () {
+    document.querySelector(".arjs-loader").style.display = "none";
+  });
+</script>
 </body>
